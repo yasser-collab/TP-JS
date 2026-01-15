@@ -1,0 +1,60 @@
+body { background-color: chartreuse;
+}
+header{
+    background-color: black;color: chartreuse; text-align: center; padding: 15px;
+}
+main{background-color: black;color: chartreuse; text-align: center;}
+h1{text-align: center;;color: chartreuse;}
+p{
+    text-transform: uppercase;color: chartreuse;
+}
+    
+nav a{
+    color: chartreuse;}
+    
+    .liens-pages {
+    margin-top: 30px;}
+    div a{
+        color: chartreuse;
+    }
+    footer{
+        background-color: black; color: red;
+    }
+
+body{
+    background-color: chartreuse;
+}
+
+main{
+    position: relative;            
+    background-image: url(img/GY3VKX1MR-backdrop_wide.avif);
+    background-size: cover;           
+    background-position: center;      }
+    h1{
+       
+    }
+    p{
+        font-size: 18px;
+        color: black;
+    }
+    ul{
+        font-size: 18px;
+        color: black;
+    }
+    
+legend{
+    color: black;
+}
+li{
+    font-size: 18px;
+}
+footer p{color: red;}
+.images-personnages{
+      width: 100px;
+    height: auto;        
+   
+  
+    
+}
+  
+
