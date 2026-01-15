@@ -10,7 +10,7 @@ const personnages = [ {
     },
     {
       nom: "kurapika",
-      image:"",
+      image:"img/kurapika prime.png",
       description: "dernier survivant du clan kurta, il cherche a venger son peuple en traquant la brigade fantome",
     },
     {
